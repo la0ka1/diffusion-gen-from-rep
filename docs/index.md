@@ -12,7 +12,7 @@ classes: wide
 <a class="btn btn--arxiv" href="https://arxiv.org/abs/2512.20963"><i class="fas fa-file-alt" aria-hidden="true"></i> arXiv</a>
 <a class="btn btn--alpha" href="https://alphaxiv.org/abs/2512.20963"><i class="fas fa-comments" aria-hidden="true"></i> alphaXiv</a>
 <a class="btn btn--openreview" href="https://openreview.net/forum?id=57THeGgNAN"><i class="fas fa-book-open" aria-hidden="true"></i> OpenReview</a>
-<a class="btn btn--warning" href="https://drive.google.com/file/d/12A0cRa1vq_kCqEHYl_2rMLuMIZv64RmV/view?usp=drive_link"><i class="fas fa-chalkboard" aria-hidden="true"></i> Slides</a>
+<a class="btn btn--warning" href="https://la0ka1.github.io/files/slides_diffusion_gen_from_rep_deepmath.pdf"><i class="fas fa-chalkboard" aria-hidden="true"></i> Slides</a>
 </p>
 
 <p class="author-row">
