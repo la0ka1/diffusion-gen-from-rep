@@ -5,14 +5,14 @@ layout: single
 classes: wide
 ---
 
-<p class="home-heading"><a href="https://la0ka1.github.io/blogs/" aria-label="Back to Zekai's blogs"><span aria-hidden="true">&larr;</span> Back to Zekai's blogs</a></p>
+<p class="home-heading"><a href="https://la0ka1.github.io/blogs/" aria-label="Back to Zekai's blogs"><img class="blog-logo" src="{{ '/assets/figures/blog.svg' | relative_url }}" alt="" aria-hidden="true" /> Back to Zekai's blogs</a></p>
 
 <p class="button-row">
 <a class="btn btn--success" href="{{ site.github.repository_url }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
-<a class="btn btn--arxiv" href="https://arxiv.org/abs/2512.20963"><i class="fas fa-file-alt" aria-hidden="true"></i> arXiv</a>
-<a class="btn btn--alpha" href="https://alphaxiv.org/abs/2512.20963"><i class="fas fa-comments" aria-hidden="true"></i> alphaXiv</a>
+<a class="btn btn--arxiv" href="https://arxiv.org/abs/2512.20963"><img class="btn-logo" src="{{ '/assets/figures/arxiv.svg' | relative_url }}" alt="" aria-hidden="true" /> arXiv</a>
+<a class="btn btn--alpha" href="https://alphaxiv.org/abs/2512.20963"><img class="btn-logo" src="{{ '/assets/figures/alphaxiv.svg' | relative_url }}" alt="" aria-hidden="true" /> alphaXiv</a>
 <a class="btn btn--openreview" href="https://openreview.net/forum?id=57THeGgNAN"><i class="fas fa-book-open" aria-hidden="true"></i> OpenReview</a>
-<a class="btn btn--warning" href="https://la0ka1.github.io/files/slides_diffusion_gen_from_rep_deepmath.pdf"><i class="fas fa-chalkboard" aria-hidden="true"></i> Slides</a>
+<a class="btn btn--warning" href="https://la0ka1.github.io/files/slides_diffusion_gen_from_rep_deepmath.pdf"><img class="btn-logo" src="{{ '/assets/figures/slides.svg' | relative_url }}" alt="" aria-hidden="true" /> Slides</a>
 </p>
 
 <p class="author-row">
